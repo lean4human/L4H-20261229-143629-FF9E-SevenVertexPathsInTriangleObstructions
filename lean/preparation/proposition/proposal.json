@@ -1,0 +1,78 @@
+{
+  "clauses": [
+    {
+      "excerpt": "for every $p$, the graph $G_{3,p}$ is $P_7$-free",
+      "id": "main",
+      "lean_fragment": "∀ p : Nat, 1 ≤ p →\n  ¬ ∃ vertex : Fin 7 → Fin (3 * p - 2),\n    (∀ i j, vertex i = vertex j → i = j) ∧\n      ∀ i j,\n        let d := max (vertex i).val (vertex j).val - min (vertex i).val (vertex j).val\n        (0 < d ∧ (d = 1 ∨ d + 1 = 3 * p - 2 ∨ d % 3 = 2)) ↔\n          i.val + 1 = j.val ∨ j.val + 1 = i.val",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-ff860c38bcff8a9f316bed6bcb8816bf1186309e",
+  "reading": {
+    "en": {
+      "contribution": "This is the smallest parameter case and an unconditional starting point for any argument about the entire family. The proposed target makes the relabeling to the earlier construction explicit and includes the single-vertex boundary case.",
+      "credit": "Chudnovsky, Goedgebeur, Schaudt and Zhong give the proof of the obstruction construction, which they attribute to Alexey Pokrovskiy.",
+      "motivation": "This section studies the possible lengths of induced paths in a family constructed for graph coloring obstructions.",
+      "statement": "For every integer $p \\ge 1$, the graph $G_{3,p}$ has no induced subgraph isomorphic to the path on seven vertices.",
+      "title": "Seven-vertex induced paths are excluded in the triangle obstruction family"
+    },
+    "zh": {
+      "contribution": "将先前结果与本文图的邻接定义对齐，并显式处理最小参数的边界。",
+      "credit": "保留原文作者及原构造、既有证明的出处。",
+      "motivation": "本节研究一族染色障碍图能够包含多长的诱导路径。",
+      "statement": "对每个整数 $p \\ge 1$，图 $G_{3,p}$ 都没有与七顶点路径同构的诱导子图。",
+      "title": "三角色障碍图族排除七顶点诱导路径"
+    }
+  },
+  "repository": "lean4human/L4H-20261229-143629-FF9E-SevenVertexPathsInTriangleObstructions",
+  "review_scope": {
+    "boundary_cases": "At size parameter one the host is a single vertex, so no injective map from seven vertices exists.",
+    "correspondence": {
+      "conclusion": "For every positive size parameter, there is no injective vertex map that preserves and reflects adjacency from the seven-vertex path.",
+      "correspondence": "The labels of the path graph represent its vertices in path order. An induced occurrence gives an embedding by following those labels, and an embedding gives the induced occurrence by taking its range.",
+      "definitions": "The sorted vertex pair has positive unsigned difference. Its three allowable adjacency conditions are a consecutive pair, a wraparound pair, and a difference congruent to one less than the odd parameter. This agrees with the neighbor shifts in Section 6.1.",
+      "hypotheses": "The quantifiers range over natural numbers with the lower bounds in the statement. The parity hypothesis is retained where the odd parameter varies.",
+      "reviewer": "site-review-07N9h0_qk02tClNgqvd5HrSIiDYtgUlnRS8BOEUtobw",
+      "scope": "The earlier graph has parameter r equal to p minus one. Its order and all of its adjacency shifts agree when p is at least two. At p equal to one the current graph has one vertex.",
+      "source_statement": "For every integer $p \\ge 1$, the graph $G_{3,p}$ has no induced subgraph isomorphic to the path on seven vertices."
+    },
+    "dependencies": "The adjacency definition is from Section 6.1. The Lean proposition uses natural numbers and finite types.",
+    "domains": "Finite simple graphs on the interval of vertex labels and paths on the specified number of vertices.",
+    "nonvacuity": "The allowed parameter sets are nonempty. The path lengths are positive throughout the allowed domain, and the vertex count is unbounded as the size parameter increases.",
+    "preparer": "site-publication-ff860c38bcff8a9f316bed6bcb8816bf1186309e",
+    "reviewer": "site-review-07N9h0_qk02tClNgqvd5HrSIiDYtgUlnRS8BOEUtobw",
+    "source_sha256": "2ff3c3c4211d1d989b4ba9f615b9396fbba2fa8917ec4c51bd6fe57bd15a2e32",
+    "target_digest": "f25089369781946a74a1d0c641403cac13ae3067f620ff703fd565bc4b108740"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Maria Chudnovsky",
+      "Jan Goedgebeur",
+      "Oliver Schaudt",
+      "Mingxian Zhong"
+    ],
+    "locator": "PDF page 23, Section 6.4, opening paragraph",
+    "path": "README.md",
+    "prior_credit": "Chudnovsky, Goedgebeur, Schaudt and Zhong give the proof of the obstruction construction, which they attribute to Alexey Pokrovskiy.",
+    "revision": "ff860c38bcff8a9f316bed6bcb8816bf1186309e",
+    "sha256": "2ff3c3c4211d1d989b4ba9f615b9396fbba2fa8917ec4c51bd6fe57bd15a2e32"
+  },
+  "source_digest": "2ff3c3c4211d1d989b4ba9f615b9396fbba2fa8917ec4c51bd6fe57bd15a2e32",
+  "sources": {
+    "README.md": {
+      "sha256": "2ff3c3c4211d1d989b4ba9f615b9396fbba2fa8917ec4c51bd6fe57bd15a2e32"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop := (\n∀ p : Nat, 1 ≤ p →\n  ¬ ∃ vertex : Fin 7 → Fin (3 * p - 2),\n    (∀ i j, vertex i = vertex j → i = j) ∧\n      ∀ i j,\n        let d := max (vertex i).val (vertex j).val - min (vertex i).val (vertex j).val\n        (0 < d ∧ (d = 1 ∨ d + 1 = 3 * p - 2 ∨ d % 3 = 2)) ↔\n          i.val + 1 = j.val ∨ j.val + 1 = i.val\n)\n",
+    "state": "preparing",
+    "target_digest": "f25089369781946a74a1d0c641403cac13ae3067f620ff703fd565bc4b108740"
+  },
+  "target_id": "proposition"
+}

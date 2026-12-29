@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At p equal to one the host is Fin one and cannot admit an injection from Fin seven. At p two the earlier parameter is r one and gives four vertices; p three corresponds to the earlier seven-vertex graph.",
+      "clause": "main",
+      "conclusion": "Negating such an injective adjacency-preserving and adjacency-reflecting map is exactly exclusion of a seven-vertex induced path. It does not merely exclude a non-induced path or a path with seven edges.",
+      "definitions": "Fin of three p minus two is the label interval from zero to three p minus three. The positive sorted difference, the ordinary successor, the wrap pair and remainder two give the simple graph adjacency.",
+      "dependencies": "The graph definition is Section 6.1 of the assigned edition. For p at least two the complete earlier Section 8 proof applies after r equals p minus one; the remaining endpoint uses only finite cardinality.",
+      "hypotheses": "The lower bound on p ensures the host order is positive. Injection and the adjacency equivalence are both inside the negated existential and describe precisely an induced seven-vertex path.",
+      "nonvacuity": "Positive values of p exist and host order grows without bound. The statement therefore includes genuine large finite graphs, while the singleton endpoint is verified by cardinality rather than an undefined earlier r zero.",
+      "quantifiers": "The target quantifies every natural p with one at most p. This is the positive integer domain of the source, with no upper cutoff and no hidden parity restriction on p.",
+      "scope_and_credit": "The current edition states this known case and attributes it to Chudnovsky, Goedgebeur, Schaudt and Zhong, whose earlier proof credits Pokrovskiy. The revised other source form and earlier written-proof citation now accurately distinguish statement and proof editions.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "d892d84e440e9fd86d08ce3823e5fcfd5b1b736b5f60edcc43cb3bbd20fdaa45",
+  "repository": "lean4human/L4H-20261229-143629-FF9E-SevenVertexPathsInTriangleObstructions",
+  "reviewer_operation": "site-review-07N9h0_qk02tClNgqvd5HrSIiDYtgUlnRS8BOEUtobw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The revised first point now uses primary form other, with matching English and Chinese publication form tags. This correctly distinguishes the statement in Section 6.4, opening paragraph, PDF page 23 of https://arxiv.org/pdf/2404.11704v2 from the earlier proof that it cites. The retained earlier written-proof reference now locates Section 8, Lemma 13, proof of seven-vertex exclusion, PDF pages 25 through 27 of https://arxiv.org/pdf/1504.06979v2, which includes its final case. The entire concrete-family proof and parameter substitution were checked independently: for p at least two set r equal to p minus one, so both the orders and all modular offsets agree. At p one the submitted simple host has one vertex, so a seven-vertex injection is impossible. The current clause audit explicitly negates the induced embedding and its revised boundary text addresses this precise assertion. The complete target bytes are unchanged from the mathematically supported earlier assignment, and supported author and Pokrovskiy credit is retained. The complete canonical target, both publication languages, the source quote, inclusive parameter guards, graph definition, injection and both induced-adjacency directions were checked. The refreshed exact manuscript digest and unchanged exact Lean digest bind this audit to the assigned revision eight.",
+  "source_digest": "2ff3c3c4211d1d989b4ba9f615b9396fbba2fa8917ec4c51bd6fe57bd15a2e32",
+  "target_id": "proposition"
+}

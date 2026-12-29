@@ -12,21 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "f25089369781946a74a1d0c641403cac13ae3067f620ff703fd565bc4b108740",
-      "source": {
-        "revision": "ff860c38bcff8a9f316bed6bcb8816bf1186309e",
-        "path": "README.md",
-        "sha256": "2ff3c3c4211d1d989b4ba9f615b9396fbba2fa8917ec4c51bd6fe57bd15a2e32",
-        "authors": [
-          "Maria Chudnovsky",
-          "Jan Goedgebeur",
-          "Oliver Schaudt",
-          "Mingxian Zhong"
-        ],
-        "locator": "PDF page 23, Section 6.4, opening paragraph",
-        "prior_credit": "Chudnovsky, Goedgebeur, Schaudt and Zhong give the proof of the obstruction construction, which they attribute to Alexey Pokrovskiy."
-      },
       "reading": {
         "en": {
           "statement": "For every integer $p \\ge 1$, the graph $G_{3,p}$ has no induced subgraph isomorphic to the path on seven vertices.",
@@ -38,7 +23,46 @@
           "title": "三角色障碍图族排除七顶点诱导路径",
           "value": "核验这个先前已知的特例可给一般参数的研究提供一个经检验的起点，同时显式覆盖单顶点的退化情况。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "At size parameter one the host is a single vertex, so no injective map from seven vertices exists.",
+        "correspondence": {
+          "conclusion": "For every positive size parameter, there is no injective vertex map that preserves and reflects adjacency from the seven-vertex path.",
+          "correspondence": "The labels of the path graph represent its vertices in path order. An induced occurrence gives an embedding by following those labels, and an embedding gives the induced occurrence by taking its range.",
+          "definitions": "The sorted vertex pair has positive unsigned difference. Its three allowable adjacency conditions are a consecutive pair, a wraparound pair, and a difference congruent to one less than the odd parameter. This agrees with the neighbor shifts in Section 6.1.",
+          "hypotheses": "The quantifiers range over natural numbers with the lower bounds in the statement. The parity hypothesis is retained where the odd parameter varies.",
+          "reviewer": "site-review-07N9h0_qk02tClNgqvd5HrSIiDYtgUlnRS8BOEUtobw",
+          "scope": "The earlier graph has parameter r equal to p minus one. Its order and all of its adjacency shifts agree when p is at least two. At p equal to one the current graph has one vertex.",
+          "source_statement": "For every integer $p \\ge 1$, the graph $G_{3,p}$ has no induced subgraph isomorphic to the path on seven vertices."
+        },
+        "dependencies": "The adjacency definition is from Section 6.1. The Lean proposition uses natural numbers and finite types.",
+        "domains": "Finite simple graphs on the interval of vertex labels and paths on the specified number of vertices.",
+        "evidence": {
+          "audit_sha256": "72ee67857a86f1a0b6706d28888e4ec6d6931582af520516e02276a143a0d633",
+          "owner_pull_request": 1,
+          "proposal_sha256": "d892d84e440e9fd86d08ce3823e5fcfd5b1b736b5f60edcc43cb3bbd20fdaa45"
+        },
+        "nonvacuity": "The allowed parameter sets are nonempty. The path lengths are positive throughout the allowed domain, and the vertex count is unbounded as the size parameter increases.",
+        "preparer": "site-publication-ff860c38bcff8a9f316bed6bcb8816bf1186309e",
+        "reviewer": "site-review-07N9h0_qk02tClNgqvd5HrSIiDYtgUlnRS8BOEUtobw",
+        "source_sha256": "2ff3c3c4211d1d989b4ba9f615b9396fbba2fa8917ec4c51bd6fe57bd15a2e32",
+        "target_digest": "f25089369781946a74a1d0c641403cac13ae3067f620ff703fd565bc4b108740"
+      },
+      "source": {
+        "authors": [
+          "Maria Chudnovsky",
+          "Jan Goedgebeur",
+          "Oliver Schaudt",
+          "Mingxian Zhong"
+        ],
+        "locator": "PDF page 23, Section 6.4, opening paragraph",
+        "path": "README.md",
+        "prior_credit": "Chudnovsky, Goedgebeur, Schaudt and Zhong give the proof of the obstruction construction, which they attribute to Alexey Pokrovskiy.",
+        "revision": "ff860c38bcff8a9f316bed6bcb8816bf1186309e",
+        "sha256": "2ff3c3c4211d1d989b4ba9f615b9396fbba2fa8917ec4c51bd6fe57bd15a2e32"
+      },
+      "state": "ready",
+      "target_digest": "f25089369781946a74a1d0c641403cac13ae3067f620ff703fd565bc4b108740"
     }
   }
 }
