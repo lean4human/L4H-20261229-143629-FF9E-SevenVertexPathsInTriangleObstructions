@@ -9,5 +9,36 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261229-143629-FF9E-SevenVertexPathsInTriangleObstructions",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "f25089369781946a74a1d0c641403cac13ae3067f620ff703fd565bc4b108740",
+      "source": {
+        "revision": "ff860c38bcff8a9f316bed6bcb8816bf1186309e",
+        "path": "README.md",
+        "sha256": "2ff3c3c4211d1d989b4ba9f615b9396fbba2fa8917ec4c51bd6fe57bd15a2e32",
+        "authors": [
+          "Maria Chudnovsky",
+          "Jan Goedgebeur",
+          "Oliver Schaudt",
+          "Mingxian Zhong"
+        ],
+        "locator": "PDF page 23, Section 6.4, opening paragraph",
+        "prior_credit": "Chudnovsky, Goedgebeur, Schaudt and Zhong give the proof of the obstruction construction, which they attribute to Alexey Pokrovskiy."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every integer $p \\ge 1$, the graph $G_{3,p}$ has no induced subgraph isomorphic to the path on seven vertices.",
+          "title": "Seven-vertex induced paths are excluded in the triangle obstruction family",
+          "value": "This is the smallest parameter case and an unconditional starting point for any argument about the entire family. The proposed target makes the relabeling to the earlier construction explicit and includes the single-vertex boundary case."
+        },
+        "zh": {
+          "statement": "对每个整数 $p \\ge 1$，图 $G_{3,p}$ 都没有与七顶点路径同构的诱导子图。",
+          "title": "三角色障碍图族排除七顶点诱导路径",
+          "value": "核验这个先前已知的特例可给一般参数的研究提供一个经检验的起点，同时显式覆盖单顶点的退化情况。"
+        }
+      }
+    }
+  }
 }
